@@ -26,13 +26,13 @@ const HeroSection = () => {
               Revolutionizing Property Investment in Africa
             </div>
             
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Intelligent Real Estate <br />
-              <span className="text-primary-foreground">Decisions for Africa</span>
+            <h1 className="font-heading text-4xl md:text-4xl lg:text-6xl font-bold leading-tight">
+            Tired of Guessing? 
+              <span className="text-primary-foreground">Invest Smarter</span> in Real Estates
             </h1>
             
-            <p className="text-lg md:text-xl text-gray-300 max-w-xl">
-              Build resilient, profitable property portfolios with institutional-grade market intelligence fused with crucial climate risk and sustainability insights.
+            <p className="text-lg text-gray-300 max-w-xl">
+              Build resilient, profitable property portfolios with institutional-grade market intelligence fused with crucial climate risk and sustainability insights along with an AI Assistant to answer all your questions.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
