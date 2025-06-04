@@ -119,14 +119,14 @@ const InsightsSection = () => {
                           { label: "Occupancy Rate", value: city === "lagos" ? "86%" : city === "nairobi" ? "91%" : "83%" },
                           { label: "New Developments", value: city === "lagos" ? "72" : city === "nairobi" ? "58" : "64" }
                         ].map((item, index) => (
-                          <div key={index} className="bg-muted/30 rounded-md p-3">
+                          <div key={index} className="bg-muted rounded-md p-3">
                             <div className="text-sm text-muted-foreground">{item.label}</div>
                             <div className="text-lg font-medium mt-1">{item.value}</div>
                           </div>
                         ))}
                       </div>
                       
-                      <div className="bg-muted/30 rounded-md p-3">
+                      <div className="bg-muted rounded-md p-3">
                         <div className="text-sm text-muted-foreground mb-2">Hot Areas</div>
                         <div className="flex flex-wrap gap-2">
                           {(city === "lagos" ? 
