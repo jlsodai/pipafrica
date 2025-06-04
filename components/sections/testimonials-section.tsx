@@ -2,6 +2,7 @@
 
 import { motion } from '@/lib/motion';
 import { Star, Quote } from 'lucide-react';
+import Image from 'next/image';
 
 const testimonials = [
   {
@@ -31,12 +32,30 @@ const testimonials = [
 ];
 
 const companyLogos = [
-  "Lagos Investment Partners",
-  "Nairobi Heights Development",
-  "Accra Real Estate Fund",
-  "Property Masters Africa",
-  "East African Properties",
-  "Sahara Ventures"
+  // {
+  //   name: "Lagos Investment Partners",
+  //   logo: "https://images.pexels.com/photos/2581337/pexels-photo-2581337.jpeg"
+  // },
+  {
+    name: "Nairobi Heights Development",
+    logo: "https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg"
+  },
+  {
+    name: "Accra Real Estate Fund",
+    logo: "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg"
+  },
+  {
+    name: "Property Masters Africa",
+    logo: "https://images.pexels.com/photos/1370704/pexels-photo-1370704.jpeg"
+  },
+  {
+    name: "East African Properties",
+    logo: "https://images.pexels.com/photos/273209/pexels-photo-273209.jpeg"
+  },
+  {
+    name: "Sahara Ventures",
+    logo: "https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg"
+  }
 ];
 
 const TestimonialsSection = () => {
@@ -62,7 +81,7 @@ const TestimonialsSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <motion.div
               key={index}
@@ -105,7 +124,7 @@ const TestimonialsSection = () => {
           ))}
         </div>
 
-        <motion.div
+        {/* <motion.div
           className="rounded-2xl bg-muted/50 p-8 border border-border"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -115,19 +134,35 @@ const TestimonialsSection = () => {
           <div className="text-center text-sm text-muted-foreground mb-8">
             Trusted by Africa's leading real estate companies
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
-            {companyLogos.map((company, index) => (
-              <div 
-                key={index}
-                className="flex items-center justify-center h-12"
-              >
-                <span className="text-sm font-medium text-muted-foreground">
-                  {company}
-                </span>
-              </div>
-            ))}
+          <div className="relative">
+            <div className="absolute left-0 top-0 w-20 h-full bg-gradient-to-r from-muted/50 to-transparent z-10" />
+            <div className="absolute right-0 top-0 w-20 h-full bg-gradient-to-l from-muted/50 to-transparent z-10" />
+            <motion.div 
+              className="flex gap-8 items-center"
+              initial={{ x: 0 }}
+              animate={{ x: "-50%" }}
+              transition={{
+                duration: 20,
+                repeat: Infinity,
+                ease: "linear"
+              }}
+            >
+              {[...companyLogos, ...companyLogos].map((company, index) => (
+                <div 
+                  key={index} 
+                  className="flex-shrink-0 w-32 h-20 relative rounded-lg overflow-hidden"
+                >
+                  <Image
+                    src={company.logo}
+                    alt={company.name}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+              ))}
+            </motion.div>
           </div>
-        </motion.div>
+        </motion.div> */}
       </div>
     </section>
   );
