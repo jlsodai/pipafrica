@@ -66,11 +66,11 @@ const FeaturesSection = () => {
               viewport={{ once: true }}
             >
               <Card className="border border-border bg-card hover:shadow-md transition-shadow h-full">
-                <CardHeader className="pb-2">
-                  <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${feature.color}`}>
+                <CardHeader className="pb-2 flex-row items-center gap-4">
+                  <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color}`}>
                     <feature.icon className="h-6 w-6" />
                   </div>
-                  <CardTitle className="text-xl font-medium flex items-center">
+                  <CardTitle className="text-xl font-medium flex items-center mt-0 leading-none">
                     {feature.title}
                     <ArrowUpRight className="h-4 w-4 ml-1 opacity-50" />
                   </CardTitle>
