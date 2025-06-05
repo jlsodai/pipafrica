@@ -81,7 +81,7 @@ const ProcessSection = () => {
     <section className="w-full bg-slate-50 dark:bg-slate-900">
       <div className="container mx-auto px-4">
         <div className="py-20">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-xl mx-auto mb-16">
             <div className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm text-primary mb-6">
               Our Process
             </div>
@@ -105,10 +105,10 @@ const ProcessSection = () => {
                   index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
                 } gap-12 items-center`}
               >
-                <div className="w-full lg:w-1/2 space-y-6">
-                  <div className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm text-primary">
+                <div className="w-full lg:w-1/2 space-y-6 lg:px-32">
+                  {/* <div className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm text-primary">
                     Stage {index + 1}
-                  </div>
+                  </div> */}
                   
                   <div>
                     <h3 className="text-sm uppercase tracking-wider text-muted-foreground mb-2">
