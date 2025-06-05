@@ -4,8 +4,16 @@ import { useEffect, useRef } from 'react';
 import { Button } from '@/components/ui/button';
 import { motion } from '@/lib/motion';
 import { ArrowRight, Building2, BarChart2, Shield, LineChart } from 'lucide-react';
+import { useTypewriter } from '@/hooks/use-typewriter';
 
 const HeroSection = () => {
+  const typewriterText = useTypewriter([
+    "Make informed, future-proof property investments in Africa.",
+    "Access institutional-grade market intelligence and analytics.",
+    "Evaluate climate risks and sustainability metrics.",
+    "Discover high-potential investment opportunities.",
+  ], 50, 30, 3000);
+
   return (
     <section className="relative w-full overflow-hidden pt-20 lg:pt-0 min-h-screen">
       {/* Background with gradient overlay */}
@@ -26,13 +34,13 @@ const HeroSection = () => {
               Revolutionizing Property Investment in Africa
             </div>
             
-            <h1 className="font-heading text-4xl md:text-4xl lg:text-6xl font-bold leading-tight">
-            Tired of Guessing? 
-              <span className="text-primary-foreground">Invest Smarter</span> in Real Estates
+            <h1 className="font-heading text-4xl md:text-4xl lg:text-6xl font-bold leading-tight min-h-[3em] lg:min-h-[2em]">
+              {typewriterText}
+              <span className="animate-pulse">|</span>
             </h1>
             
             <p className="text-lg text-gray-300 max-w-xl">
-              Build resilient, profitable property portfolios with institutional-grade market intelligence fused with crucial climate risk and sustainability insights along with an AI Assistant to answer all your questions.
+              Property Insight Pro gives individual investors the deep market intelligence, financial tools, and climate insights of the pros, along with an AI Assistant to answer all your questions.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -69,7 +77,6 @@ const HeroSection = () => {
           >
             {/* Main Chart */}
             <div className="col-span-7 relative">
-              {/* <div className="absolute -top-4 -left-4 right-4 bottom-4 border border-white/20 rounded-lg"></div> */}
               <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg p-6 shadow-xl">
                 <div className="bg-white rounded-md shadow-sm p-4 mb-4">
                   <div className="flex items-center justify-between mb-3">
@@ -128,7 +135,6 @@ const HeroSection = () => {
 
             {/* Secondary Chart */}
             <div className="hidden xl:block col-span-5 relative">
-              {/* <div className="absolute -top-2 -left-2 right-2 bottom-2 border border-white/20 rounded-lg"></div> */}
               <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg p-4 shadow-xl h-full">
                 <div className="flex items-center gap-2 mb-4">
                   <LineChart className="h-4 w-4 text-green-400" />
