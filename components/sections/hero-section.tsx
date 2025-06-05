@@ -9,9 +9,9 @@ import { useTypewriter } from '@/hooks/use-typewriter';
 const HeroSection = () => {
   const typewriterText = useTypewriter([
     "Make informed, future-proof property investments in Africa.",
-    "Access institutional-grade market intelligence and analytics.",
+    "Access institutional grade market intelligence and analytics.",
     "Evaluate climate risks and sustainability metrics.",
-    "Discover high-potential investment opportunities.",
+    "Discover high potential investment opportunities.",
   ], 50, 30, 3000);
 
   return (
@@ -31,7 +31,7 @@ const HeroSection = () => {
           >
             <div className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm backdrop-blur-sm">
               <span className="mr-2 inline-block h-2 w-2 rounded-full bg-green-400"></span>
-              Revolutionizing Property Investment in Africa
+              AI Powered Real Estate Investment Platform
             </div>
             
             <h1 className="font-heading text-4xl md:text-4xl lg:text-6xl font-bold leading-tight min-h-[3em] lg:min-h-[2em]">
